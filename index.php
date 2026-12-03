@@ -6,7 +6,14 @@
     <title>Document</title>
 </head>
 <body>
-    ajsjsjs
+    <?php
+
+    /*
+
+    devo fare il form con 6 campi
+    utilizzo la funzione della similarità per trovare i pokemon simili la prossima volta
+    */
+    ?>
     
 </body>
 </html>
